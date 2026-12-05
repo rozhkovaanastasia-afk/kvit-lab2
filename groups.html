@@ -4,11 +4,12 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Мої групи | Kvit</title>
+        <link rel="stylesheet" href="css/style.css">
     </head>
     <body>
-        <a href="#content">Перейти до основного вмісту</a>
+        <a class="skip-link" href="#content">Перейти до основного вмісту</a>
 
-        <header>
+        <header class="site-header">
             <p><a href="index.html">Kvit</a> - облік спільних витрат</p>
             <nav aria-label="Основна навігація">
                 <ul>
@@ -21,7 +22,7 @@
             </nav>
         </header>
 
-        <main id="content" tabindex="-1">
+        <main class="container" id="content" tabindex="-1">
             <h1>Мої групи</h1>
             <p>Нижче наведено навчальний приклад групи зі спільними витратами.</p>
 
@@ -35,10 +36,7 @@
                     <li>Карина</li>
                 </ul>
                 <h3>Приклади витрат</h3>
-                <ul>
-                    <li>Проживання - 1200 грн. Сплатила Анастасія.</li>
-                    <li>Продукти - 600 грн. Сплатила Олександра.</li>
-                </ul>
+                <div class="table-scroll"><table><caption>Витрати групи</caption><thead><tr><th scope="col">Опис</th><th scope="col">Сума, грн</th><th scope="col">Сплатила</th></tr></thead><tbody><tr><td>Проживання</td><td>1200</td><td>Анастасія</td></tr><tr><td>Продукти</td><td>600</td><td>Олександра</td></tr></tbody></table></div>
                 <p>
                     Дані наведено для демонстрації структури сторінки.
                     Вони не оновлюються автоматично.
@@ -48,7 +46,7 @@
         </main>
 
         <footer>
-            <p>Kvit. Лабораторна робота №2. Група КІ-43. 2026 рік.</p>
+            <p>Kvit. Лабораторна робота №3. Група КІ-43. 2026 рік.</p>
         </footer>
     </body>
 </html>

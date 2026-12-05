@@ -4,11 +4,12 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Додати витрату | Kvit</title>
+        <link rel="stylesheet" href="css/style.css">
     </head>
     <body>
-        <a href="#content">Перейти до основного вмісту</a>
+        <a class="skip-link" href="#content">Перейти до основного вмісту</a>
 
-        <header>
+        <header class="site-header">
             <p><a href="index.html">Kvit</a> - облік спільних витрат</p>
             <nav aria-label="Основна навігація">
                 <ul>
@@ -21,7 +22,7 @@
             </nav>
         </header>
 
-        <main id="content" tabindex="-1">
+        <main class="container" id="content" tabindex="-1">
             <h1>Додати витрату</h1>
             <p>Група: «Подорож у Карпати».</p>
             <p id="form-help">
@@ -33,34 +34,39 @@
             <form action="add-expense.html" method="get" aria-describedby="form-help">
                 <p>
                     <label for="description">Опис витрати:</label>
-                    <input type="text" id="description" name="description" required>
+                    <input type="text" id="description" aria-describedby="description-error" name="description" required>
+<span class="error" id="description-error">Введіть опис витрати.</span>
                 </p>
                 <p>
                     <label for="amount">Сума у гривнях:</label>
-                    <input type="number" id="amount" name="amount" min="0.01" step="0.01" required>
+                    <input type="number" id="amount" aria-describedby="amount-error" name="amount" min="0.01" step="0.01" required>
+<span class="error" id="amount-error">Введіть суму від 0,01 грн із кроком 0,01.</span>
                 </p>
                 <p>
                     <label for="date">Дата витрати:</label>
-                    <input type="date" id="date" name="date" required>
+                    <input type="date" id="date" aria-describedby="date-error" name="date" required>
+<span class="error" id="date-error">Виберіть дату.</span>
                 </p>
                 <p>
                     <label for="category">Категорія:</label>
-                    <select id="category" name="category" required>
+                    <select id="category" aria-describedby="category-error" name="category" required>
                         <option value="">Оберіть категорію</option>
                         <option value="food">Їжа</option>
                         <option value="housing">Житло</option>
                         <option value="transport">Транспорт</option>
                         <option value="other">Інше</option>
                     </select>
+<span class="error" id="category-error">Виберіть категорію.</span>
                 </p>
                 <p>
                     <label for="payer">Хто сплатив:</label>
-                    <select id="payer" name="payer" required>
+                    <select id="payer" aria-describedby="payer-error" name="payer" required>
                         <option value="">Оберіть учасницю</option>
                         <option value="anastasiia">Анастасія</option>
                         <option value="oleksandra">Олександра</option>
                         <option value="karyna">Карина</option>
                     </select>
+<span class="error" id="payer-error">Виберіть учасницю.</span>
                 </p>
                 <button type="submit">Перевірити заповнення</button>
             </form>
@@ -68,7 +74,7 @@
         </main>
 
         <footer>
-            <p>Kvit. Лабораторна робота №2. Група КІ-43. 2026 рік.</p>
+            <p>Kvit. Лабораторна робота №3. Група КІ-43. 2026 рік.</p>
         </footer>
     </body>
 </html>

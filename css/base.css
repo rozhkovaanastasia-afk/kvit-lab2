@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600&family=JetBrains+Mono&display=swap');
+:root { --green:#0D8059; --ink:#0B1F1A; --mint:#A8F0D2; --bg:#F4F7F5; --muted:#4A5F58; --error:#C8372D; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Manrope,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.7; font-size:1rem; }
+h1,h2,h3 { line-height:1.25; font-weight:800; }
+h1 { font-size:clamp(2rem,5vw,3.5rem); margin:0 0 1.5rem; max-width:22ch; }
+h2 { font-size:1.5rem; } h3 { font-size:1.125rem; }
+p { margin:0 0 1rem; } a { color:var(--green); text-underline-offset:.2em; }
+a:hover { text-decoration-thickness:2px; } ul,ol { padding-left:1.5rem; }
+img { max-width:100%; height:auto; } :focus-visible { outline:3px solid var(--green); outline-offset:4px; }
