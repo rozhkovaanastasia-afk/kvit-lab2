@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Мої групи | Kvit</title>
         <link rel="stylesheet" href="css/style.css">
+        <script src="./js/main.js" defer></script>
     </head>
     <body>
         <a class="skip-link" href="#content">Перейти до основного вмісту</a>
@@ -23,10 +24,11 @@
         </header>
 
         <main class="container" id="content" tabindex="-1">
+            <button type="button" id="theme-toggle" aria-pressed="false" hidden>Змінити фон</button>
             <h1>Мої групи</h1>
             <p>Нижче наведено навчальний приклад групи зі спільними витратами.</p>
 
-            <section>
+            <section class="feature-card">
                 <h2>Подорож у Карпати</h2>
                 <p>Валюта групи - українська гривня.</p>
                 <h3>Учасниці</h3>
@@ -46,7 +48,7 @@
         </main>
 
         <footer>
-            <p>Kvit. Лабораторна робота №3. Група КІ-43. 2026 рік.</p>
+            <p>Kvit. Лабораторна робота №4. Група КІ-43. <time id="current-date"></time></p>
         </footer>
     </body>
 </html>

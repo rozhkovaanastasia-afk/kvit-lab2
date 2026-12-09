@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Головна | Kvit</title>
         <link rel="stylesheet" href="css/style.css">
+        <script src="./js/main.js" defer></script>
     </head>
     <body>
         <a class="skip-link" href="#content">Перейти до основного вмісту</a>
@@ -23,6 +24,7 @@
         </header>
 
         <main class="container" id="content" tabindex="-1">
+            <button type="button" id="theme-toggle" aria-pressed="false" hidden>Змінити фон</button>
             <h1>Сервіс обліку спільних витрат Kvit</h1>
             <p>
                 Kvit допомагає вести облік покупок у компаніях друзів,
@@ -31,7 +33,7 @@
             <p>
                 У сервісі можна буде записувати витрати групи, визначати
                 частку кожного учасника та переглядати борги.
-                На цьому етапі створено адаптивні HTML-сторінки з CSS-оформленням.
+                На цьому етапі доступні адаптивні сторінки та інтерактивна форма перевірки витрати.
             </p>
             <img
                 src="images/mountains.svg"
@@ -40,7 +42,7 @@
                 height="240"
             >
 
-            <section>
+            <section class="feature-card">
                 <h2>Для чого потрібен Kvit</h2>
                 <ul>
                     <li>Збирати записи про спільні покупки в одному місці.</li>
@@ -49,7 +51,7 @@
                 </ul>
             </section>
 
-            <section>
+            <section class="feature-card">
                 <h2>Порядок роботи із сервісом</h2>
                 <ol>
                     <li>Створити групу та запросити учасників.</li>
@@ -62,10 +64,12 @@
                 </p>
                 <p><a href="groups.html">Переглянути приклад групи</a></p>
             </section>
+            <button type="button" id="more-toggle" aria-expanded="false" aria-controls="more-content" hidden>Показати більше</button>
+            <div id="more-content"><p>Для перевірки витрати вкажіть опис, суму, дату, категорію та учасницю, яка сплатила. Після успішної перевірки введені дані відображаються на сторінці. Автоматичний розподіл боргів поки не реалізовано.</p></div>
         </main>
 
         <footer>
-            <p>Kvit. Лабораторна робота №3. Група КІ-43. 2026 рік.</p>
+            <p>Kvit. Лабораторна робота №4. Група КІ-43. <time id="current-date"></time></p>
         </footer>
     </body>
 </html>

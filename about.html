@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Про сервіс | Kvit</title>
         <link rel="stylesheet" href="css/style.css">
+        <script src="./js/main.js" defer></script>
     </head>
     <body>
         <a class="skip-link" href="#content">Перейти до основного вмісту</a>
@@ -23,6 +24,7 @@
         </header>
 
         <main class="container" id="content" tabindex="-1">
+            <button type="button" id="theme-toggle" aria-pressed="false" hidden>Змінити фон</button>
             <h1>Про сервіс Kvit</h1>
             <p>
                 Назва походить від слова «квитатися», тобто розрахуватися
@@ -30,7 +32,7 @@
                 зрозумілими для всіх учасників.
             </p>
 
-            <section>
+            <section class="feature-card">
                 <h2>Проблема, яку вирішує сервіс</h2>
                 <p>
                     Записи в чатах і нотатках легко загубити. Коли покупок
@@ -39,7 +41,7 @@
                 </p>
             </section>
 
-            <section>
+            <section class="feature-card">
                 <h2>Цільова аудиторія</h2>
                 <h3>Студенти та сусіди</h3>
                 <p>Спільні витрати на продукти, побутові речі й комунальні послуги.</p>
@@ -49,7 +51,7 @@
                 <p>Ведення записів про спільні закупівлі та внески учасників.</p>
             </section>
 
-            <section>
+            <section class="feature-card">
                 <h2>Поточний етап</h2>
                 <p>
                     У лабораторній роботі №2 створено структуру сайту,
@@ -60,7 +62,7 @@
         </main>
 
         <footer>
-            <p>Kvit. Лабораторна робота №3. Група КІ-43. 2026 рік.</p>
+            <p>Kvit. Лабораторна робота №4. Група КІ-43. <time id="current-date"></time></p>
         </footer>
     </body>
 </html>

@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Додати витрату | Kvit</title>
         <link rel="stylesheet" href="css/style.css">
+        <script src="./js/main.js" defer></script>
     </head>
     <body>
         <a class="skip-link" href="#content">Перейти до основного вмісту</a>
@@ -23,15 +24,16 @@
         </header>
 
         <main class="container" id="content" tabindex="-1">
+            <button type="button" id="theme-toggle" aria-pressed="false" hidden>Змінити фон</button>
             <h1>Додати витрату</h1>
             <p>Група: «Подорож у Карпати».</p>
             <p id="form-help">
                 Це навчальна HTML-форма. Усі поля обов’язкові.
-                Після перевірки заповнення сторінка відкриється повторно.
+                JavaScript перевіряє поля та показує введені дані без перезавантаження сторінки.
                 Дані не зберігаються та не додаються до списку витрат.
             </p>
 
-            <form action="add-expense.html" method="get" aria-describedby="form-help">
+            <form id="expense-form" action="add-expense.html" method="get" aria-describedby="form-help">
                 <p>
                     <label for="description">Опис витрати:</label>
                     <input type="text" id="description" aria-describedby="description-error" name="description" required>
@@ -70,11 +72,13 @@
                 </p>
                 <button type="submit">Перевірити заповнення</button>
             </form>
+            <p id="form-status" role="status" aria-live="polite"></p>
+            <div id="form-result" hidden></div>
             <p><a href="groups.html">Повернутися до групи</a></p>
         </main>
 
         <footer>
-            <p>Kvit. Лабораторна робота №3. Група КІ-43. 2026 рік.</p>
+            <p>Kvit. Лабораторна робота №4. Група КІ-43. <time id="current-date"></time></p>
         </footer>
     </body>
 </html>

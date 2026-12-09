@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Контакти | Kvit</title>
         <link rel="stylesheet" href="css/style.css">
+        <script src="./js/main.js" defer></script>
     </head>
     <body>
         <a class="skip-link" href="#content">Перейти до основного вмісту</a>
@@ -23,10 +24,11 @@
         </header>
 
         <main class="container" id="content" tabindex="-1">
+            <button type="button" id="theme-toggle" aria-pressed="false" hidden>Змінити фон</button>
             <h1>Контакти команди</h1>
             <p>Проєкт виконують студентки групи КІ-43.</p>
 
-            <section>
+            <section class="feature-card">
                 <h2>Виконавиці</h2>
                 <ul>
                     <li>Рожкова Анастасія</li>
@@ -36,7 +38,7 @@
                 <p>Публічну контактну адресу команди поки не визначено.</p>
             </section>
 
-            <section>
+            <section class="feature-card">
                 <h2>Про навчальний проєкт</h2>
                 <p>
                     Kvit розробляється як сервіс обліку спільних витрат.
@@ -48,7 +50,7 @@
         </main>
 
         <footer>
-            <p>Kvit. Лабораторна робота №3. Група КІ-43. 2026 рік.</p>
+            <p>Kvit. Лабораторна робота №4. Група КІ-43. <time id="current-date"></time></p>
         </footer>
     </body>
 </html>

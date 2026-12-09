@@ -1,6 +1,6 @@
 .site-header p>a { font-family:Sora,Arial,sans-serif; font-size:1.8rem; font-weight:600; text-decoration:none; }
 nav a { display:block; padding:.6rem .8rem; border-radius:.5rem; text-decoration:none; font-weight:700; }
-nav a:hover { background:var(--mint); } nav a[aria-current="page"] { background:var(--green); color:white; }
+nav a.menu-hover { background:var(--mint); color:var(--ink); } nav a[aria-current="page"] { background:var(--green); color:white; }
 .skip-link { position:absolute; left:1rem; top:-8rem; padding:.5rem; background:white; z-index:2; } .skip-link:focus { top:.5rem; }
 label { display:block; font-weight:700; margin-bottom:.4rem; }
 input,select,button { font:inherit; } input,select { width:100%; padding:.7rem; min-height:3rem; border:1px solid var(--muted); border-radius:.5rem; background:white; color:var(--ink); }
@@ -9,3 +9,16 @@ button { border:0; border-radius:.5rem; padding:.8rem 1.2rem; background:var(--g
 input:user-invalid,select:user-invalid { border:2px solid var(--error); }
 input:user-invalid+.error,select:user-invalid+.error { display:block; }
 .table-scroll { overflow-x:auto; } table { border-collapse:collapse; width:100%; text-align:left; } caption { text-align:left; font-weight:700; margin-bottom:.5rem; } th,td { padding:.8rem; border-bottom:1px solid #d3ddd7; } th { background:var(--mint); } td:nth-child(2) { font-family:'JetBrains Mono',monospace; } 
+
+[hidden] { display:none !important; }
+body.alternate-background { background:var(--mint); }
+#theme-toggle { margin-bottom:1.5rem; }
+#more-content { margin-top:1rem; }
+.keyboard-hint { margin-top:1.5rem; color:var(--muted); }
+input.is-invalid, select.is-invalid { border:2px solid var(--error); }
+.error.is-visible { display:block; }
+#form-status { margin-top:1.5rem; font-weight:700; }
+#form-status.status-error { color:var(--error); }
+#form-status.status-success { color:var(--green); }
+#form-result { padding:1.5rem; border:1px solid var(--green); background:white; border-radius:1rem; }
+form button { align-self:end; }
